@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-15T00:01:06.475750+00:00",
+ "updated": "2026-12-19T00:05:50.419728+00:00",
  "signals": [
+  {
+   "id": "AUDJPY|1d|2026-12-18T00:00:00+00:00",
+   "pair": "AUDJPY",
+   "tf": "1d",
+   "side": "BUY",
+   "strategy": "bollinger",
+   "entry": 104.091003,
+   "sl": 102.523583,
+   "tp": 107.225844,
+   "rsi": 34.3,
+   "decimals": 3,
+   "bar_time": "2026-12-18T00:00:00+00:00",
+   "stats": {
+    "trades": 40,
+    "win_rate": 30.0,
+    "profit_factor": 0.86
+   },
+   "indicators": {
+    "candle_time": "2026-12-18T00:00:00+00:00",
+    "close": 104.091003,
+    "rsi14": 34.34,
+    "ema9": 104.708261,
+    "ema21": 105.672512,
+    "ema200": 109.178462,
+    "trend": "down",
+    "macd": -1.0620659,
+    "macd_signal": -0.9900768,
+    "macd_hist": -0.0719891,
+    "atr14": 1.0449469,
+    "atr_pips": 104.5,
+    "bb_upper": 107.110208,
+    "bb_mid": 105.429551,
+    "bb_lower": 103.748893
+   },
+   "features": {
+    "pattern": "shooting star",
+    "pattern_vs_trade": "against",
+    "trend": "down",
+    "bigger_trend": "up",
+    "direction_vs_trade": "mixed",
+    "rsi_zone": "weak (30-45)",
+    "volatility": "normal",
+    "weekday": "Friday",
+    "session": "daily candle",
+    "news_next_24h": "not set up",
+    "news_prev_24h": "not set up",
+    "news_titles": ""
+   },
+   "status": "open"
+  },
   {
    "id": "AUDCAD|1d|2026-11-27T00:00:00+00:00",
    "pair": "AUDCAD",
