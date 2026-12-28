@@ -1,7 +1,7 @@
 {
- "closed_trades": 22522,
- "last_closed_utc": "2026-12-28T02:45:00+00:00",
- "total_r": -6711.26,
+ "closed_trades": 22533,
+ "last_closed_utc": "2026-12-28T02:55:00+00:00",
+ "total_r": -6719.33,
  "factors": [
   {
    "name": "Setup (timeframe + strategy)",
@@ -32,11 +32,11 @@
     },
     {
      "value": "1h ema_rsi",
-     "trades": 254,
-     "wins": 93,
-     "win_rate": 36.6,
-     "total_r": -0.46,
-     "avg_r": -0.002
+     "trades": 256,
+     "wins": 94,
+     "win_rate": 36.7,
+     "total_r": 0.07,
+     "avg_r": 0.0
     },
     {
      "value": "4h bollinger",
@@ -64,11 +64,11 @@
     },
     {
      "value": "1h confluence",
-     "trades": 271,
+     "trades": 272,
      "wins": 95,
-     "win_rate": 35.1,
-     "total_r": -9.98,
-     "avg_r": -0.037
+     "win_rate": 34.9,
+     "total_r": -11.09,
+     "avg_r": -0.041
     },
     {
      "value": "4h rsi_reversion",
@@ -80,11 +80,11 @@
     },
     {
      "value": "1h bollinger",
-     "trades": 517,
-     "wins": 178,
-     "win_rate": 34.4,
-     "total_r": -30.03,
-     "avg_r": -0.058
+     "trades": 518,
+     "wins": 179,
+     "win_rate": 34.6,
+     "total_r": -28.13,
+     "avg_r": -0.054
     },
     {
      "value": "1h macd",
@@ -120,11 +120,11 @@
     },
     {
      "value": "15m bollinger",
-     "trades": 1812,
+     "trades": 1815,
      "wins": 587,
-     "win_rate": 32.4,
-     "total_r": -367.62,
-     "avg_r": -0.203
+     "win_rate": 32.3,
+     "total_r": -371.2,
+     "avg_r": -0.205
     },
     {
      "value": "15m confluence",
@@ -160,18 +160,18 @@
     },
     {
      "value": "5m rsi_reversion",
-     "trades": 2960,
+     "trades": 2963,
      "wins": 964,
-     "win_rate": 32.6,
-     "total_r": -981.89,
-     "avg_r": -0.332
+     "win_rate": 32.5,
+     "total_r": -986.17,
+     "avg_r": -0.333
     },
     {
      "value": "5m confluence",
-     "trades": 2592,
+     "trades": 2593,
      "wins": 833,
      "win_rate": 32.1,
-     "total_r": -870.83,
+     "total_r": -872.35,
      "avg_r": -0.336
     },
     {
@@ -221,26 +221,26 @@
     },
     {
      "value": "1h",
-     "trades": 1525,
-     "wins": 533,
+     "trades": 1529,
+     "wins": 535,
      "win_rate": 35.0,
-     "total_r": -65.97,
-     "avg_r": -0.043
+     "total_r": -64.65,
+     "avg_r": -0.042
     },
     {
      "value": "15m",
-     "trades": 5691,
+     "trades": 5694,
      "wins": 1829,
      "win_rate": 32.1,
-     "total_r": -1198.54,
+     "total_r": -1202.12,
      "avg_r": -0.211
     },
     {
      "value": "5m",
-     "trades": 14844,
+     "trades": 14848,
      "wins": 4694,
      "win_rate": 31.6,
-     "total_r": -5411.91,
+     "total_r": -5417.71,
      "avg_r": -0.365
     },
     {
@@ -258,34 +258,34 @@
    "rows": [
     {
      "value": "bollinger",
-     "trades": 7195,
-     "wins": 2406,
+     "trades": 7199,
+     "wins": 2407,
      "win_rate": 33.4,
-     "total_r": -1809.53,
-     "avg_r": -0.251
+     "total_r": -1811.21,
+     "avg_r": -0.252
     },
     {
      "value": "rsi_reversion",
-     "trades": 4458,
+     "trades": 4461,
      "wins": 1470,
      "win_rate": 33.0,
-     "total_r": -1175.67,
-     "avg_r": -0.264
+     "total_r": -1179.94,
+     "avg_r": -0.265
     },
     {
      "value": "confluence",
-     "trades": 3930,
+     "trades": 3932,
      "wins": 1265,
      "win_rate": 32.2,
-     "total_r": -1110.31,
+     "total_r": -1112.95,
      "avg_r": -0.283
     },
     {
      "value": "ema_rsi",
-     "trades": 4032,
-     "wins": 1200,
+     "trades": 4034,
+     "wins": 1201,
      "win_rate": 29.8,
-     "total_r": -1504.83,
+     "total_r": -1504.3,
      "avg_r": -0.373
     },
     {
@@ -303,19 +303,19 @@
    "rows": [
     {
      "value": "SELL",
-     "trades": 10567,
-     "wins": 3821,
+     "trades": 10569,
+     "wins": 3823,
      "win_rate": 36.2,
-     "total_r": -1893.37,
+     "total_r": -1889.83,
      "avg_r": -0.179
     },
     {
      "value": "BUY",
-     "trades": 11955,
+     "trades": 11964,
      "wins": 3384,
      "win_rate": 28.3,
-     "total_r": -4817.89,
-     "avg_r": -0.403
+     "total_r": -4829.5,
+     "avg_r": -0.404
     }
    ]
   },
@@ -332,18 +332,18 @@
     },
     {
      "value": "major",
-     "trades": 6381,
+     "trades": 6383,
      "wins": 2199,
      "win_rate": 34.5,
-     "total_r": -1641.85,
-     "avg_r": -0.257
+     "total_r": -1644.61,
+     "avg_r": -0.258
     },
     {
      "value": "cross",
-     "trades": 14704,
-     "wins": 4514,
+     "trades": 14713,
+     "wins": 4516,
      "win_rate": 30.7,
-     "total_r": -4969.42,
+     "total_r": -4974.73,
      "avg_r": -0.338
     }
    ]
@@ -489,19 +489,19 @@
     },
     {
      "value": "AUDUSD",
-     "trades": 1091,
+     "trades": 1092,
      "wins": 398,
-     "win_rate": 36.5,
-     "total_r": -351.38,
-     "avg_r": -0.322
+     "win_rate": 36.4,
+     "total_r": -352.73,
+     "avg_r": -0.323
     },
     {
      "value": "AUDJPY",
-     "trades": 895,
+     "trades": 896,
      "wins": 275,
      "win_rate": 30.7,
-     "total_r": -299.95,
-     "avg_r": -0.335
+     "total_r": -301.09,
+     "avg_r": -0.336
     },
     {
      "value": "AUDNZD",
@@ -521,11 +521,11 @@
     },
     {
      "value": "AUDCHF",
-     "trades": 420,
+     "trades": 421,
      "wins": 110,
-     "win_rate": 26.2,
-     "total_r": -167.58,
-     "avg_r": -0.399
+     "win_rate": 26.1,
+     "total_r": -168.83,
+     "avg_r": -0.401
     },
     {
      "value": "EURCAD",
@@ -537,11 +537,11 @@
     },
     {
      "value": "NZDUSD",
-     "trades": 1051,
+     "trades": 1052,
      "wins": 378,
-     "win_rate": 36.0,
-     "total_r": -440.39,
-     "avg_r": -0.419
+     "win_rate": 35.9,
+     "total_r": -441.8,
+     "avg_r": -0.42
     },
     {
      "value": "NZDJPY",
@@ -561,27 +561,27 @@
     },
     {
      "value": "NZDCAD",
-     "trades": 816,
-     "wins": 264,
+     "trades": 817,
+     "wins": 265,
      "win_rate": 32.4,
-     "total_r": -360.39,
-     "avg_r": -0.442
+     "total_r": -358.75,
+     "avg_r": -0.439
     },
     {
      "value": "NZDCHF",
-     "trades": 597,
+     "trades": 601,
      "wins": 168,
-     "win_rate": 28.1,
-     "total_r": -317.1,
-     "avg_r": -0.531
+     "win_rate": 28.0,
+     "total_r": -322.37,
+     "avg_r": -0.536
     },
     {
      "value": "AUDCAD",
-     "trades": 453,
-     "wins": 114,
-     "win_rate": 25.2,
-     "total_r": -266.89,
-     "avg_r": -0.589
+     "trades": 455,
+     "wins": 115,
+     "win_rate": 25.3,
+     "total_r": -266.19,
+     "avg_r": -0.585
     },
     {
      "value": "EURGBP",
@@ -606,11 +606,11 @@
     },
     {
      "value": "bearish candle",
-     "trades": 4777,
-     "wins": 1678,
+     "trades": 4778,
+     "wins": 1679,
      "win_rate": 35.1,
-     "total_r": -901.91,
-     "avg_r": -0.189
+     "total_r": -900.26,
+     "avg_r": -0.188
     },
     {
      "value": "shooting star",
@@ -630,11 +630,11 @@
     },
     {
      "value": "doji",
-     "trades": 1957,
-     "wins": 630,
+     "trades": 1959,
+     "wins": 631,
      "win_rate": 32.2,
-     "total_r": -504.58,
-     "avg_r": -0.258
+     "total_r": -503.93,
+     "avg_r": -0.257
     },
     {
      "value": "bearish marubozu",
@@ -646,35 +646,35 @@
     },
     {
      "value": "bullish marubozu",
-     "trades": 1090,
+     "trades": 1092,
      "wins": 377,
-     "win_rate": 34.6,
-     "total_r": -375.29,
-     "avg_r": -0.344
+     "win_rate": 34.5,
+     "total_r": -377.51,
+     "avg_r": -0.346
     },
     {
      "value": "bullish candle",
-     "trades": 5007,
+     "trades": 5010,
      "wins": 1448,
      "win_rate": 28.9,
-     "total_r": -1827.99,
-     "avg_r": -0.365
+     "total_r": -1832.17,
+     "avg_r": -0.366
     },
     {
      "value": "hammer",
-     "trades": 1669,
+     "trades": 1670,
      "wins": 474,
      "win_rate": 28.4,
-     "total_r": -617.26,
+     "total_r": -618.45,
      "avg_r": -0.37
     },
     {
      "value": "bullish engulfing",
-     "trades": 1808,
+     "trades": 1810,
      "wins": 499,
      "win_rate": 27.6,
-     "total_r": -781.13,
-     "avg_r": -0.432
+     "total_r": -783.89,
+     "avg_r": -0.433
     },
     {
      "value": "none",
@@ -699,18 +699,18 @@
     },
     {
      "value": "neutral",
-     "trades": 4835,
-     "wins": 1555,
+     "trades": 4837,
+     "wins": 1556,
      "win_rate": 32.2,
-     "total_r": -1400.02,
-     "avg_r": -0.29
+     "total_r": -1399.37,
+     "avg_r": -0.289
     },
     {
      "value": "confirms",
-     "trades": 15193,
-     "wins": 4762,
+     "trades": 15202,
+     "wins": 4763,
      "win_rate": 31.3,
-     "total_r": -4812.66,
+     "total_r": -4821.37,
      "avg_r": -0.317
     }
    ]
@@ -720,26 +720,26 @@
    "rows": [
     {
      "value": "mixed",
-     "trades": 4525,
-     "wins": 1521,
+     "trades": 4526,
+     "wins": 1522,
      "win_rate": 33.6,
-     "total_r": -1109.75,
+     "total_r": -1107.85,
      "avg_r": -0.245
     },
     {
      "value": "against both trends",
-     "trades": 9714,
+     "trades": 9720,
      "wins": 3150,
      "win_rate": 32.4,
-     "total_r": -2665.65,
-     "avg_r": -0.274
+     "total_r": -2673.9,
+     "avg_r": -0.275
     },
     {
      "value": "with both trends",
-     "trades": 8283,
-     "wins": 2534,
+     "trades": 8287,
+     "wins": 2535,
      "win_rate": 30.6,
-     "total_r": -2935.86,
+     "total_r": -2937.58,
      "avg_r": -0.354
     }
    ]
@@ -757,27 +757,27 @@
     },
     {
      "value": "strong (55-70)",
-     "trades": 8075,
-     "wins": 2793,
+     "trades": 8078,
+     "wins": 2794,
      "win_rate": 34.6,
-     "total_r": -1817.61,
+     "total_r": -1817.94,
      "avg_r": -0.225
     },
     {
      "value": "weak (30-45)",
-     "trades": 9475,
-     "wins": 2927,
+     "trades": 9481,
+     "wins": 2928,
      "win_rate": 30.9,
-     "total_r": -3014.49,
-     "avg_r": -0.318
+     "total_r": -3019.78,
+     "avg_r": -0.319
     },
     {
      "value": "oversold (<30)",
-     "trades": 751,
+     "trades": 753,
      "wins": 229,
-     "win_rate": 30.5,
-     "total_r": -244.58,
-     "avg_r": -0.326
+     "win_rate": 30.4,
+     "total_r": -247.02,
+     "avg_r": -0.328
     },
     {
      "value": "neutral (45-55)",
@@ -794,26 +794,26 @@
    "rows": [
     {
      "value": "high",
-     "trades": 4545,
+     "trades": 4551,
      "wins": 1440,
-     "win_rate": 31.7,
-     "total_r": -1172.59,
-     "avg_r": -0.258
+     "win_rate": 31.6,
+     "total_r": -1179.9,
+     "avg_r": -0.259
     },
     {
      "value": "normal",
-     "trades": 15033,
-     "wins": 4813,
+     "trades": 15034,
+     "wins": 4814,
      "win_rate": 32.0,
-     "total_r": -4153.1,
+     "total_r": -4151.2,
      "avg_r": -0.276
     },
     {
      "value": "low",
-     "trades": 2944,
-     "wins": 952,
+     "trades": 2948,
+     "wins": 953,
      "win_rate": 32.3,
-     "total_r": -1385.57,
+     "total_r": -1388.22,
      "avg_r": -0.471
     }
    ]
@@ -831,19 +831,19 @@
     },
     {
      "value": "Thursday",
-     "trades": 4608,
-     "wins": 1434,
+     "trades": 4609,
+     "wins": 1435,
      "win_rate": 31.1,
-     "total_r": -1400.52,
-     "avg_r": -0.304
+     "total_r": -1398.63,
+     "avg_r": -0.303
     },
     {
      "value": "Friday",
-     "trades": 3667,
+     "trades": 3670,
      "wins": 1165,
-     "win_rate": 31.8,
-     "total_r": -1163.98,
-     "avg_r": -0.317
+     "win_rate": 31.7,
+     "total_r": -1167.34,
+     "avg_r": -0.318
     },
     {
      "value": "Tuesday",
@@ -855,11 +855,11 @@
     },
     {
      "value": "Monday",
-     "trades": 4723,
-     "wins": 1433,
+     "trades": 4730,
+     "wins": 1434,
      "win_rate": 30.3,
-     "total_r": -1715.44,
-     "avg_r": -0.363
+     "total_r": -1722.04,
+     "avg_r": -0.364
     },
     {
      "value": "Sunday",
@@ -892,10 +892,10 @@
     },
     {
      "value": "London",
-     "trades": 5272,
+     "trades": 5275,
      "wins": 1764,
-     "win_rate": 33.5,
-     "total_r": -1338.77,
+     "win_rate": 33.4,
+     "total_r": -1342.14,
      "avg_r": -0.254
     },
     {
@@ -908,10 +908,10 @@
     },
     {
      "value": "Asia",
-     "trades": 6242,
-     "wins": 1963,
+     "trades": 6250,
+     "wins": 1965,
      "win_rate": 31.4,
-     "total_r": -2107.62,
+     "total_r": -2112.33,
      "avg_r": -0.338
     },
     {
@@ -937,10 +937,10 @@
    "rows": [
     {
      "value": "not recorded",
-     "trades": 22522,
-     "wins": 7205,
+     "trades": 22533,
+     "wins": 7207,
      "win_rate": 32.0,
-     "total_r": -6711.26,
+     "total_r": -6719.33,
      "avg_r": -0.298
     }
    ]
